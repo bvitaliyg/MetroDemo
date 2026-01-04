@@ -1,0 +1,22 @@
+[versions]
+kotlin = "2.3.0"
+ksp = "2.3.4"
+
+kotlinPoet = "2.2.0"
+metro = "0.9.3"
+
+[plugins]
+kotlinJvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+metro = { id = "dev.zacsweers.metro", version.ref = "metro" }
+
+[libraries]
+metroRuntime = { module = "dev.zacsweers.metro:runtime", version.ref = "metro" }
+square-kotlinPoet = { module = "com.squareup:kotlinpoet", version.ref = "kotlinPoet" }
+square-kotlinPoetKsp = { module = "com.squareup:kotlinpoet-ksp", version.ref = "kotlinPoet" }
+
+ksp-autoServiceProcessor = { module = "dev.zacsweers.autoservice:auto-service-ksp", version = "1.2.0" }
+ksp-autoServiceAnnotation = { module = "com.google.auto.service:auto-service-annotations", version = "1.1.1" }
+ksp-autoCommon = { module = "com.google.auto:auto-common", version = "1.2.2" }
+ksp-api = { module = "com.google.devtools.ksp:symbol-processing-api", version.ref = "ksp" }
